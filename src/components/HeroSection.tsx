@@ -2,6 +2,7 @@ import React from "react";
 import { ArrowRight, FileText, Github, Linkedin, Mail, Send } from "lucide-react";
 import { motion } from "motion/react";
 import { ResumeData } from "../types";
+import avatar from "../assets/images/developer_avatar_1784354405978.jpg";
 
 interface HeroSectionProps {
   data: ResumeData;
@@ -11,7 +12,7 @@ interface HeroSectionProps {
 
 export default function HeroSection({ data, onContactClick, onResumeClick }: HeroSectionProps) {
   // Use the generated image path
-  const avatarUrl = "/src/assets/images/developer_avatar_1784354405978.jpg";
+  const avatarUrl = avatar;
 
   return (
     <section
