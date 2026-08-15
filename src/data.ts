@@ -3,7 +3,7 @@ import { ResumeData } from "./types";
 export const resumeData: ResumeData = {
   name: "Aanish Rizmy",
   title: "Software Engineer – AI & Backend",
-  tagline: "Architecting intelligent backend services, cross-platform security applications, and computer vision models.",
+  tagline: "Building AI-powered systems across intelligent agents, machine learning, computer vision, and backend engineering.",
   bio: "I am a Software Engineer focused on building robust AI backend services, cross-platform security shells, and machine learning pipelines. With hands-on experience in full-stack development, LLM architectures (RAG), and computer vision, I enjoy turning research and complex ideas into production-ready digital products that scale.",
   email: "aanishrizmy28@gmail.com",
   phone: "+94 740 386 547",
